@@ -1,4 +1,4 @@
-const fs = require('fs');
+9const fs = require('fs');
 if (fs.existsSync('config.env')) require('dotenv').config({ path: './config.env' });
 
 function convertToBool(text, fault = 'true') {
@@ -37,3 +37,4 @@ module.exports = {
     ANTI_DEL_PATH: process.env.ANTI_DEL_PATH || "log",
     AUTO_RECORDING: convertToBool(process.env.AUTO_RECORDING, "false")
 };
+
